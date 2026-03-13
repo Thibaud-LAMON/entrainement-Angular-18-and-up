@@ -1,23 +1,42 @@
-# entrainement-Angular-18-19
+# entrainement-Angular-20
 
-Formation personnelle à Angular 18 suivant ce cours en ligne https://www.youtube.com/watch?v=U71TQN68QGU. Sera suivi par une découverte d'Angular 19
+Formation personnelle à Angular 20 suivant ce cours en ligne https://www.youtube.com/watch?v=U71TQN68QGU.
 
 ## Cours 1 - Installation de l'environnement de dév
 
-Pour faire tourner Angular, il faut :
+### 1. Vocabulaire
 
-- un env d'exécution JS ([Node.js](https://nodejs.org/en))
-- un package manager (NPM)
-- un IDE ([VSCode](https://code.visualstudio.com/download) ou autre)
+- Node.js : environnement permettant d'éxecuter du JS
+- NPM : installe et gère des packages JS
+- Angular : framework de création d'application web en TS
+- TypeScript (TS) : Sur-ensemble de JS, commandes JS marchent dans TS mais commandes TS ne marchent pas dans JS
+
+### 2. Installer NPM et Node
+
+Pour installer NPM :
+
+Rendez-vous sur [le site de Node.js](https://nodejs.org/en) puis dans un terminal, exécuter :
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.4/install.sh | bash
+\. "$HOME/.nvm/nvm.sh"
+nvm install 24
+```
+
+### 3. Installer Angular
 
 Pour installer Angular :
-
 ```
 npm uninstall -g @angular/cli cache clean #si déjà installé mais qu'on souhaite le màj
 npm install -g @angular/cli
 ```
 
-Dans VSCode : installer les extensions "Angular Essentials (Version 18)"" par **_John Papa_** et "Auto import" par **_steoates_**.
+### 4. Installer VS Code
+
+Télécharger sur [le site de VSCode](https://code.visualstudio.com/download)
+Dans VSCode : installer les extensions "Angular Language Service" par **_Angular_**, "Angular Essentials (Version 18)" par **_John Papa_** et "Auto import" par **_steoates_**.
+
+
+____________
 
 ## Cours 2 - Premier projet
 
